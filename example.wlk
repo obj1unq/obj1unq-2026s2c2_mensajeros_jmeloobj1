@@ -1,12 +1,29 @@
 object paquete {
+	estáPago = false
 	method precioPaquete(lugar) {
 		return lugar.precioPaquete()
 	}
 
+method estáPago(){
+	return estáPago
+}
+method pagarPaquete(){
+	estáPago = true
+}
+
+method puedeSerEntregado(persona, destino) {
+  return if (destino = puenteBrooklyn){
+	 (persona.peso() >= 1000)
+  }
+  else if (destino = matrix){
+		persona.puedeLlamar() = true
+  }
+}
 	
 }
 
 object matrix{
+	
 	method precioPaquete(){
 		return 500
 	}
@@ -18,4 +35,48 @@ object puenteBrooklyn{
 	method precioPaquete(){
 		return 150
 	}
+}
+
+object jeanGray{
+	var puedeLlamar = true 
+	var peso = 65
+method peso() {
+  return peso
+}
+method puedeLlamar() {
+  return puedeLlamar
+}
+}
+
+object neo{
+	var puedeLlamar = false
+ 	var peso = 0
+method peso() {
+  return peso
+}
+method puedeLlamar() {
+  return puedeLlamar
+}
+}
+
+object saraConnor {
+	var puedeLlamar = false
+ var peso = 0
+method peso() {
+  return peso
+}
+method pesoVehículo(vehículo) {
+  return if(vehículo = moto ){
+	100
+  }
+  else if (vehículo = camión){
+	500 
+  }
+}
+method peso(_peso) {
+  peso = _peso + self.pesoVehículo(vehículo)
+}
+method puedeLlamar() {
+  return puedeLlamar
+}
 }
