@@ -1,16 +1,21 @@
 object paquete {
 
 lugarDeEntrega = puenteBrooklyn
-	estáPago = false
+	pagoPaquete = 0
 	method precioPaquete(lugar) {
 		return lugar.precioPaquete()
 	}
 
 method estáPago(){
-	return estáPago
+	return pagoPaquete = lugarDeEntrega.precioPaquete()
 }
 method pagarPaquete(){
-	estáPago = true
+	if lugarDeEntrega = puenteBrooklyn {
+		pagoPaquete = 150
+	}
+	else if lugarDeEntrega = matrix{
+		pagoPaquete = 500
+	}
 }
 
 method puedeSerEntregado(persona, destino) {
