@@ -1,4 +1,6 @@
 object paquete {
+
+lugarDeEntrega = puenteBrooklyn
 	estáPago = false
 	method precioPaquete(lugar) {
 		return lugar.precioPaquete()
@@ -19,9 +21,27 @@ method puedeSerEntregado(persona, destino) {
 		persona.puedeLlamar() = true
   }
 }
-	
+
+method lugarDeEntrega(lugarDeEntrega){
+	lugarDeEntrega = steven.dondeEstá()
 }
 
+method lugarDeEntregaEs(lugarDeEntrega) {
+  return lugarDeEntrega
+}
+
+}
+
+
+object steven{
+	var estáEn = matrix
+	method dondeEstá() {
+	return estáEn	
+	}
+
+}
+
+	
 object matrix{
 	
 	method precioPaquete(){
